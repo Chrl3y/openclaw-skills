@@ -60,6 +60,28 @@ Priority: Workspace > Local > Bundled
 You can also paste the skill's GitHub repository link directly into your assistant's chat and ask it to use it. The assistant will handle the setup automatically in the background.
 
 
+## Claude Code Skills
+
+A selection of the most useful skills from this list have been adapted as native **Claude Code slash commands** — no OpenClaw installation required. Clone this repo and they're available directly in your Claude Code sessions.
+
+### Usage
+
+Copy the `.claude/commands/` folder into your project to make the commands project-scoped, or into `~/.claude/commands/` for global availability.
+
+### Available Commands
+
+| Command | Description | Source |
+|---------|-------------|--------|
+| `/conventional-commits` | Format commit messages using the Conventional Commits spec | [bastos/conventional-commits](https://github.com/openclaw/skills/tree/main/skills/bastos/conventional-commits/SKILL.md) |
+| `/git-workflows` | Advanced git operations: rebase, bisect, worktrees, reflog, subtrees | [gitgoodordietrying/git-workflows](https://github.com/openclaw/skills/tree/main/skills/gitgoodordietrying/git-workflows/SKILL.md) |
+| `/debug-pro` | Systematic 7-step debugging methodology with language-specific commands | [cmanfre7/debug-pro](https://github.com/openclaw/skills/tree/main/skills/cmanfre7/debug-pro/SKILL.md) |
+| `/tdd-guide` | TDD red-green-refactor workflow with test generation for Jest, Pytest, JUnit | [alirezarezvani/tdd-guide](https://github.com/openclaw/skills/tree/main/skills/alirezarezvani/tdd-guide/SKILL.md) |
+| `/claude-optimised` | Guide for writing and optimizing CLAUDE.md files | [hexnickk/claude-optimised](https://github.com/openclaw/skills/tree/main/skills/hexnickk/claude-optimised/SKILL.md) |
+
+Commands live in [`.claude/commands/`](.claude/commands/) and are adapted from their source OpenClaw skills — OpenClaw-specific tooling is removed and the core instructions are preserved.
+
+---
+
 ## Why This List Exists?
 
 OpenClaw's public registry (ClawHub) hosts **5,705 community-built skills** as of February 7, 2026. This awesome list has **2,868 skills**. Here's what we filtered out:
